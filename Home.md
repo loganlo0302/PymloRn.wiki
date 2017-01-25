@@ -1,7 +1,6 @@
 Welcome to the PymloRn wiki!
 
-[To partner](#get-partners)
-
+[To partner](##get-businessesbusiness_idpartners)
 i
 i
 i
