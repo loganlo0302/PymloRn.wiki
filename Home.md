@@ -1,24 +1,25 @@
 Welcome to the PymloRn wiki!
-
-[To Sec 3](#section-3)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Section 3
+[To partner](#get-partners)
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+## Section 3 <a id="get-partners"></a>
 
 
