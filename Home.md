@@ -22,6 +22,6 @@ i
 i
 i
 i
-## GET /business <a id="get-partners"></a>
+## GET /businesses/{business_id}/partners/
 
 
