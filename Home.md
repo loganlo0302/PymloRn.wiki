@@ -1,15 +1,16 @@
 Welcome to the PymloRn wiki!
 
-[To partner](##get-businessesbusiness_idpartners)
-i <\n>
-i
-i
-i
-i
-i
-i
-i
-i
+[To partner](#get-businessesbusiness_idpartners)
+## i
+## i
+## i
+## ii
+## ii
+## ii
+## ii
+## ii
+## ii
+## ii
 i
 i
 i
