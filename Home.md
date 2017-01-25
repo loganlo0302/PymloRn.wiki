@@ -1,7 +1,7 @@
 Welcome to the PymloRn wiki!
 
 [To partner](##get-businessesbusiness_idpartners)
-i
+i \n
 i
 i
 i
