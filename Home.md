@@ -22,6 +22,6 @@ i
 i
 i
 i
-## Section 3<a id="get-partners"></a>
+## GET /business <a id="get-partners"></a>
 
 
